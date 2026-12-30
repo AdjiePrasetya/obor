@@ -4,6 +4,7 @@ Tahap aktif: tidak ada. Tahap 0 sampai 6 selesai.
 
 ## Selesai
 - [x] Tahap 0: workspace, lint, `.gitignore`, `README.md`, CI
+- [x] Tahap 0: CI pertama kali berjalan di GitHub (Linux) pada 2026-12-30, keempat pemeriksaan lolos
 - [x] Tahap 1: `Error`, `Layout`, broadcasting, `Backend`, `RawTensor`, `Rng`
 - [x] Tahap 1: backend CPU sederhana dengan semua primitif dan operasi view
 - [x] Tahap 1: fixture NumPy (`tools/gen_numpy_fixtures.py`) dan tes bersama di `obor-testkit`
@@ -26,7 +27,6 @@ Tahap aktif: tidak ada. Tahap 0 sampai 6 selesai.
 
 ## Masalah yang diketahui
 - Ukuran yang sah tetapi melebihi RAM yang tersedia masih menghentikan program di CPU, karena alokasi `Vec` tidak mengembalikan error.
-- Alur CI belum pernah berjalan di GitHub karena belum ada `git push`.
 - `Tensor::narrow` belum ada. `RawTensor::narrow` ada, tetapi gradiennya butuh operasi padding yang belum menjadi primitif.
 - Reduksi di CPU hanya memakai satu thread.
 - Fitur `cuda` belum bisa dikompilasi di mesin pengembangan dan tidak diuji (lihat ADR 0001).
