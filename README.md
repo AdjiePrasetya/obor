@@ -84,7 +84,6 @@ Untuk mempelajari kodenya, mulai dari `crates/obor-core/src/layout.rs`, lanjut k
 ## Batasan
 
 Obor hanya mendukung `f32`, rank maksimum 6, turunan pertama, dan satu GPU.
-Daftar masalah yang diketahui ada di [PROGRESS.md](PROGRESS.md).
 
 ## Dokumen lain
 
