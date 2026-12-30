@@ -1,0 +1,6 @@
+/target/
+/data/
+*.safetensors
+__pycache__/
+*.pyc
+proptest-regressions/

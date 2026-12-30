@@ -1,0 +1,20 @@
+[package]
+name = "obor-core"
+description = "Core types for Obor: errors, layouts, the backend trait and raw tensors."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+rand.workspace = true
+rand_chacha.workspace = true
+thiserror.workspace = true
+
+[dev-dependencies]
+obor-cpu.workspace = true
+proptest.workspace = true
+

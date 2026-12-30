@@ -1,0 +1,36 @@
+[workspace]
+resolver = "3"
+members = ["crates/*"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.95"
+publish = false
+
+[workspace.dependencies]
+obor-autograd = { path = "crates/obor-autograd" }
+obor-core = { path = "crates/obor-core" }
+obor-cpu = { path = "crates/obor-cpu" }
+obor-gpu = { path = "crates/obor-gpu" }
+obor-nn = { path = "crates/obor-nn" }
+obor-testkit = { path = "crates/obor-testkit" }
+
+cubecl = { version = "0.11.4", default-features = false, features = ["std"] }
+criterion = { version = "0.8.2", default-features = false, features = ["cargo_bench_support"] }
+matrixmultiply = "0.3.11"
+proptest = "1.12.0"
+rand = { version = "0.10.5", default-features = false }
+rand_chacha = { version = "0.10.1", default-features = false }
+rayon = "1.12.0"
+safetensors = "0.8.0"
+thiserror = "2.0.24"
+
+[workspace.lints.rust]
+unsafe_code = "deny"
+missing_docs = "warn"
+
+[workspace.lints.clippy]
+unwrap_used = "deny"
+expect_used = "deny"
+panic = "deny"

@@ -1,0 +1,23 @@
+[package]
+name = "obor"
+description = "Obor: a small, readable deep learning framework."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[lints]
+workspace = true
+
+[features]
+## Adds the GPU backend, running on wgpu.
+wgpu = ["dep:obor-gpu", "obor-gpu/wgpu"]
+## Adds the GPU backend, running on CUDA.
+cuda = ["dep:obor-gpu", "obor-gpu/cuda"]
+
+[dependencies]
+obor-autograd.workspace = true
+obor-core.workspace = true
+obor-cpu.workspace = true
+obor-gpu = { workspace = true, optional = true }
+obor-nn.workspace = true

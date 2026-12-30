@@ -1,0 +1,18 @@
+[package]
+name = "obor-nn"
+description = "Layers, losses, optimizers and data loading for Obor."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+obor-autograd.workspace = true
+obor-core.workspace = true
+safetensors.workspace = true
+
+[dev-dependencies]
+obor-cpu.workspace = true

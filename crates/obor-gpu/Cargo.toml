@@ -1,0 +1,33 @@
+[package]
+name = "obor-gpu"
+description = "GPU backend for Obor."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[lints]
+workspace = true
+
+# Without this, `cargo bench` passes Criterion options to the unit test runner.
+[lib]
+bench = false
+
+[[bench]]
+name = "ops"
+harness = false
+
+[features]
+## Runs on any GPU that wgpu supports, through Vulkan, DirectX 12 or Metal.
+wgpu = ["cubecl/wgpu"]
+## Runs on NVIDIA GPUs through CUDA.
+cuda = ["cubecl/cuda"]
+
+[dependencies]
+cubecl.workspace = true
+obor-core.workspace = true
+
+[dev-dependencies]
+criterion.workspace = true
+obor-cpu.workspace = true
+obor-testkit.workspace = true
